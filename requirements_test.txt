@@ -1,4 +1,7 @@
 # Pinned so the CI tests against a known Home Assistant; Dependabot proposes
 # updates (.github/dependabot.yml). The version also pins Home Assistant.
 pytest-homeassistant-custom-component==0.13.375
+# Not pinned by Home Assistant's package, only by its package_constraints.txt:
+# newer ones broke the bluetooth fixture. Raise it together with the line above.
+habluetooth==7.1.2
 ruff==0.17.6
