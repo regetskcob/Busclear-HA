@@ -2,6 +2,7 @@
 
 from __future__ import annotations
 
+import hashlib
 from types import SimpleNamespace
 from unittest.mock import AsyncMock, patch
 
@@ -12,7 +13,12 @@ from homeassistant.core import HomeAssistant
 from homeassistant.data_entry_flow import FlowResultType
 from homeassistant.helpers.service_info.hassio import HassioServiceInfo
 
-from custom_components.knx_monitor.config_flow import Target, current_address, parse_pairing
+from custom_components.knx_monitor.config_flow import (
+    Target,
+    current_address,
+    is_knx_monitor_addon,
+    parse_pairing,
+)
 from custom_components.knx_monitor.const import DOMAIN
 
 from .conftest import BASE, TOKEN, addon_state
@@ -86,6 +92,13 @@ async def test_rediscovery_updates_token(hass: HomeAssistant, entry, addon) -> N
     assert result["type"] is FlowResultType.ABORT
     assert result["reason"] == "already_configured"
     assert entry.data["token"] == "b" * 64
+
+
+@pytest.mark.parametrize("url", ["https://github.com/regetskcob/Busclear", "https://github.com/regetskcob/KNX-Monitor"])
+def test_official_repository_slugs(url: str) -> None:
+    """Both addresses of the add-on repository, hashed as the Supervisor does it."""
+    prefix = hashlib.sha1(url.lower().encode()).hexdigest()[:8]
+    assert is_knx_monitor_addon(f"{prefix}_knx_monitor")
 
 
 async def test_discovery_from_another_add_on_is_ignored(hass: HomeAssistant, aioclient_mock) -> None:

@@ -1,6 +1,6 @@
-# Issues for Busclear live in one place: regetskcob/KNX-Monitor.
+# Issues for Busclear live in one place: regetskcob/Busclear.
 blank_issues_enabled: false
 contact_links:
   - name: Bugs and wishes / Fehler und Wünsche
-    url: https://github.com/regetskcob/KNX-Monitor/issues
+    url: https://github.com/regetskcob/Busclear/issues
     about: Please report everything about Busclear and this integration there.

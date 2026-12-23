@@ -1,6 +1,6 @@
 # Busclear for Home Assistant
 
-Integration for the [Busclear add-on](https://github.com/regetskcob/KNX-Monitor): the add-on becomes the device "Busclear" with sensors, a switch, event entities, device triggers and conditions, services, diagnostics and repairs, no MQTT broker needed. It also works with a Busclear Box or the Docker container, without Supervisor.
+Integration for the [Busclear add-on](https://github.com/regetskcob/Busclear): the add-on becomes the device "Busclear" with sensors, a switch, event entities, device triggers and conditions, services, diagnostics and repairs, no MQTT broker needed. It also works with a Busclear Box or the Docker container, without Supervisor.
 
 ## Requirements
 
@@ -10,7 +10,7 @@ Integration for the [Busclear add-on](https://github.com/regetskcob/KNX-Monitor)
 
 ## Installation
 
-1. In HACS, add `https://github.com/regetskcob/KNX-Monitor-HA` as a *custom repository* of type *Integration* and install **Busclear**.
+1. In HACS, add `https://github.com/regetskcob/Busclear-HA` as a *custom repository* of type *Integration* and install **Busclear**.
 2. Restart Home Assistant.
 3. With the add-on running, Home Assistant shows "New device found: Busclear". Confirm, done.
 
@@ -43,7 +43,7 @@ Settings → Devices & services → Busclear → three dots → Delete. Entities
 
 ## Feedback
 
-Bugs and wishes at [regetskcob/KNX-Monitor/issues](https://github.com/regetskcob/KNX-Monitor/issues).
+Bugs and wishes at [regetskcob/Busclear/issues](https://github.com/regetskcob/Busclear/issues).
 
 This repository is generated from the development repository; please open an issue instead of a pull request.
 
@@ -56,7 +56,7 @@ License: GPLv3, like Busclear.
 
 # Busclear für Home Assistant
 
-Integration für das [Busclear-Add-on](https://github.com/regetskcob/KNX-Monitor): Das Add-on wird zum Gerät „Busclear“ mit Sensoren, Schalter, Ereignis-Entitäten, Geräte-Auslösern und -Bedingungen, Diensten, Diagnose und Reparaturhinweisen, ganz ohne MQTT-Broker. Sie geht auch mit einer Busclear Box oder dem Docker-Container, ohne Supervisor.
+Integration für das [Busclear-Add-on](https://github.com/regetskcob/Busclear): Das Add-on wird zum Gerät „Busclear“ mit Sensoren, Schalter, Ereignis-Entitäten, Geräte-Auslösern und -Bedingungen, Diensten, Diagnose und Reparaturhinweisen, ganz ohne MQTT-Broker. Sie geht auch mit einer Busclear Box oder dem Docker-Container, ohne Supervisor.
 
 ## Voraussetzungen
 
@@ -66,7 +66,7 @@ Integration für das [Busclear-Add-on](https://github.com/regetskcob/KNX-Monitor
 
 ## Installation
 
-1. In HACS unter *Benutzerdefinierte Repositories* `https://github.com/regetskcob/KNX-Monitor-HA` als *Integration* hinzufügen und **Busclear** installieren.
+1. In HACS unter *Benutzerdefinierte Repositories* `https://github.com/regetskcob/Busclear-HA` als *Integration* hinzufügen und **Busclear** installieren.
 2. Home Assistant neu starten.
 3. Läuft das Add-on, meldet Home Assistant „Neues Gerät gefunden: Busclear“. Bestätigen, fertig.
 
@@ -99,7 +99,7 @@ Einstellungen → Geräte & Dienste → Busclear → drei Punkte → Löschen. E
 
 ## Rückmeldungen
 
-Fehler und Wünsche bitte unter [regetskcob/KNX-Monitor/issues](https://github.com/regetskcob/KNX-Monitor/issues).
+Fehler und Wünsche bitte unter [regetskcob/Busclear/issues](https://github.com/regetskcob/Busclear/issues).
 
 Dieses Repository wird aus dem Entwicklungsrepository erzeugt; Änderungen bitte als Issue statt als Pull Request.
 

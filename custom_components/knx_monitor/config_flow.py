@@ -23,10 +23,13 @@ CONF_LINK = "link"
 
 # Slug of the Busclear add-on: from the official repository (the
 # Supervisor's prefix is the first 8 hex digits of the SHA-1 of the lower-case
-# repository URL, https://github.com/regetskcob/knx-monitor) or from the local
-# add-on folder. Any other repository could pick a slug like
-# `deadbeef_knx_monitor` and receive the token.
-ADDON_SLUG = re.compile(r"(?:2541da37|local)_knx_monitor")
+# repository URL as the user added it) or from the local add-on folder:
+# 19d7c8cd = https://github.com/regetskcob/busclear,
+# 2541da37 = https://github.com/regetskcob/knx-monitor, its name until
+# December 2026 (GitHub redirects it, so those installations keep running).
+# Any other repository could pick a slug like `deadbeef_knx_monitor` and
+# receive the token.
+ADDON_SLUG = re.compile(r"(?:19d7c8cd|2541da37|local)_knx_monitor")
 
 
 def is_knx_monitor_addon(slug: str | None) -> bool:
@@ -34,11 +37,12 @@ def is_knx_monitor_addon(slug: str | None) -> bool:
 
     The Supervisor puts the slug of the add-on that posted a discovery message
     into it, so another add-on cannot pretend to be Busclear. Accepted are
-    the add-on from the official repository (`2541da37_knx_monitor`) and the
-    local build (`local_knx_monitor`), not the same name from another
-    repository nor an add-on whose own slug merely ends in `_knx_monitor`. Every other add-on announcing the
-    service `knx_monitor` would otherwise redirect the token and the entities
-    to itself.
+    the add-on from the official repository (`19d7c8cd_knx_monitor`, under its
+    former address `2541da37_knx_monitor`) and the local build
+    (`local_knx_monitor`), not the same name from another repository nor an
+    add-on whose own slug merely ends in `_knx_monitor`. Every other add-on
+    announcing the service `knx_monitor` would otherwise redirect the token
+    and the entities to itself.
     """
     return bool(slug) and ADDON_SLUG.fullmatch(slug) is not None
 
