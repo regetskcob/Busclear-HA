@@ -3,5 +3,5 @@
 pytest-homeassistant-custom-component==0.13.375
 # Not pinned by Home Assistant's package, only by its package_constraints.txt:
 # newer ones broke the bluetooth fixture. Raise it together with the line above.
-habluetooth==7.1.2
+habluetooth==10.0.1
 ruff==0.17.8
